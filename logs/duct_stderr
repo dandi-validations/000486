@@ -1,0 +1,69 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:22:38,193 [    INFO] Validating 36 files
+2026-12-13 02:22:48,958 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:22:49,395 [    INFO] [1/36] sub-Replay-Plaid-warm-02-nachet/sub-Replay-Plaid-warm-02-nachet_ses-20230214T110300_behavior.nwb: 2 issues
+2026-12-13 02:22:49,729 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:22:49,789 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:22:49,806 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:22:49,806 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:22:49,823 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:22:49,916 [    INFO] [2/36] sub-Replay-Plaid-warm-36-nachet/sub-Replay-Plaid-warm-36-nachet_ses-20230412T133900_behavior.nwb: 2 issues
+2026-12-13 02:22:50,019 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:22:50,027 [    INFO] [3/36] sub-Replay-Plaid-warm-19-nachet/sub-Replay-Plaid-warm-19-nachet_ses-20230314T165500_behavior.nwb: 2 issues
+2026-12-13 02:22:50,060 [    INFO] [4/36] sub-Replay-Plaid-warm-37-nachet/sub-Replay-Plaid-warm-37-nachet_ses-20230412T153000_behavior.nwb: 2 issues
+2026-12-13 02:22:50,063 [    INFO] [5/36] sub-Replay-Plaid-warm-29-nachet/sub-Replay-Plaid-warm-29-nachet_ses-20230404T125700_behavior.nwb: 2 issues
+2026-12-13 02:22:50,067 [    INFO] [6/36] sub-Replay-Plaid-warm-27-nachet/sub-Replay-Plaid-warm-27-nachet_ses-20230328T123900_behavior.nwb: 2 issues
+2026-12-13 02:22:50,094 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:22:50,103 [    INFO] [7/36] sub-Replay-Plaid-warm-14-nachet/sub-Replay-Plaid-warm-14-nachet_ses-20230308T113300_behavior.nwb: 2 issues
+2026-12-13 02:22:50,227 [    INFO] [8/36] sub-Replay-warm-31-nachet/sub-Replay-warm-31-nachet_ses-20230404T170700_behavior.nwb: 2 issues
+2026-12-13 02:22:50,301 [    INFO] [9/36] sub-Replay-Plaid-warm-22-nachet/sub-Replay-Plaid-warm-22-nachet_ses-20230315T170400_behavior.nwb: 2 issues
+2026-12-13 02:22:50,644 [    INFO] [10/36] sub-Replay-Plaid-warm-06-nachet/sub-Replay-Plaid-warm-06-nachet_ses-20230228T120800_behavior.nwb: 2 issues
+2026-12-13 02:22:50,956 [    INFO] [11/36] sub-Replay-Plaid-warm-03-nachet/sub-Replay-Plaid-warm-03-nachet_ses-20230214T125400_behavior.nwb: 2 issues
+2026-12-13 02:22:51,122 [    INFO] [12/36] sub-Replay-Plaid-warm-18-nachet/sub-Replay-Plaid-warm-18-nachet_ses-20230314T141400_behavior.nwb: 2 issues
+2026-12-13 02:22:51,246 [    INFO] [13/36] sub-Replay-Plaid-warm-33-nachet/sub-Replay-Plaid-warm-33-nachet_ses-20230411T150800_behavior.nwb: 2 issues
+2026-12-13 02:22:51,358 [    INFO] [14/36] sub-Replay-Plaid-warm-16-nachet/sub-Replay-Plaid-warm-16-nachet_ses-20230308T163200_behavior.nwb: 2 issues
+2026-12-13 02:22:51,461 [    INFO] [15/36] sub-Replay-Plaid-warm-21-nachet/sub-Replay-Plaid-warm-21-nachet_ses-20230315T143100_behavior.nwb: 2 issues
+2026-12-13 02:22:51,686 [    INFO] [16/36] sub-Replay-Plaid-warm-12-nachet/sub-Replay-Plaid-warm-12-nachet_ses-20230307T152300_behavior.nwb: 2 issues
+2026-12-13 02:22:51,777 [    INFO] [17/36] sub-Replay-Plaid-warm-25-nachet/sub-Replay-Plaid-warm-25-nachet_ses-20230327T165300_behavior.nwb: 2 issues
+2026-12-13 02:22:51,878 [    INFO] [18/36] sub-Replay-Plaid-warm-17-nachet/sub-Replay-Plaid-warm-17-nachet_ses-20230314T104200_behavior.nwb: 2 issues
+2026-12-13 02:22:52,043 [    INFO] [19/36] sub-Replay-Plaid-warm-20-nachet/sub-Replay-Plaid-warm-20-nachet_ses-20230315T124100_behavior.nwb: 2 issues
+2026-12-13 02:22:52,153 [    INFO] [20/36] sub-Replay-Plaid-warm-09-nachet/sub-Replay-Plaid-warm-09-nachet_ses-20230301T115600_behavior.nwb: 2 issues
+2026-12-13 02:22:52,358 [    INFO] [21/36] sub-Replay-Plaid-warm-13-nachet/sub-Replay-Plaid-warm-13-nachet_ses-20230307T171300_behavior.nwb: 2 issues
+2026-12-13 02:22:52,566 [    INFO] [22/36] sub-Replay-Plaid-warm-01-nachet/sub-Replay-Plaid-warm-01-nachet_ses-20230213T141400_behavior.nwb: 2 issues
+2026-12-13 02:22:52,644 [    INFO] [23/36] sub-Replay-Plaid-warm-28-nachet/sub-Replay-Plaid-warm-28-nachet_ses-20230328T161500_behavior.nwb: 2 issues
+2026-12-13 02:22:52,779 [    INFO] [24/36] sub-Replay-Plaid-warm-34-nachet/sub-Replay-Plaid-warm-34-nachet_ses-20230411T165700_behavior.nwb: 2 issues
+2026-12-13 02:22:52,939 [    INFO] [25/36] sub-Replay-Plaid-warm-05-nachet/sub-Replay-Plaid-warm-05-nachet_ses-20230228T102000_behavior.nwb: 2 issues
+2026-12-13 02:22:53,124 [    INFO] [26/36] sub-Replay-Plaid-warm-35-nachet/sub-Replay-Plaid-warm-35-nachet_ses-20230412T114800_behavior.nwb: 2 issues
+2026-12-13 02:22:53,287 [    INFO] [27/36] sub-Replay-Plaid-warm-04-nachet/sub-Replay-Plaid-warm-04-nachet_ses-20230214T144600_behavior.nwb: 2 issues
+2026-12-13 02:22:53,381 [    INFO] [28/36] sub-Replay-Plaid-warm-30-nachet/sub-Replay-Plaid-warm-30-nachet_ses-20230404T150000_behavior.nwb: 2 issues
+2026-12-13 02:22:53,574 [    INFO] [29/36] sub-Replay-Plaid-warm-08-nachet/sub-Replay-Plaid-warm-08-nachet_ses-20230228T164700_behavior.nwb: 2 issues
+2026-12-13 02:22:53,728 [    INFO] [30/36] sub-Replay-Plaid-warm-11-nachet/sub-Replay-Plaid-warm-11-nachet_ses-20230307T123600_behavior.nwb: 2 issues
+2026-12-13 02:22:53,883 [    INFO] [31/36] sub-Replay-Plaid-warm-24-nachet/sub-Replay-Plaid-warm-24-nachet_ses-20230327T150500_behavior.nwb: 2 issues
+2026-12-13 02:22:53,945 [    INFO] [32/36] sub-Replay-Plaid-warm-07-nachet/sub-Replay-Plaid-warm-07-nachet_ses-20230228T145500_behavior.nwb: 2 issues
+2026-12-13 02:22:54,032 [    INFO] [33/36] sub-Replay-warm-26-nachet/sub-Replay-warm-26-nachet_ses-20230328T103700_behavior.nwb: 2 issues
+2026-12-13 02:22:54,117 [    INFO] [34/36] sub-Replay-Plaid-warm-32-nachet/sub-Replay-Plaid-warm-32-nachet_ses-20230411T122100_behavior.nwb: 2 issues
+2026-12-13 02:22:54,241 [    INFO] [35/36] sub-Replay-Plaid-warm-15-nachet/sub-Replay-Plaid-warm-15-nachet_ses-20230308T143100_behavior.nwb: 2 issues
+2026-12-13 02:22:54,334 [    INFO] [36/36] sub-Replay-Plaid-warm-23-nachet/sub-Replay-Plaid-warm-23-nachet_ses-20230327T131300_behavior.nwb: 2 issues
+2026-12-13 02:22:55,508 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 108
+By severity:
+  ERROR: 72
+  INFO: 36
+By validator:
+  dandi: 36
+  pynwb: 36
+  nwbinspector: 36
+By standard:
+  N/A: 72
+  DANDI-LAYOUT: 36
+2026-12-13 02:22:55,509 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.22.35Z-4090.log
+2026-12-13 02:22:56,237 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.22.56Z-14306.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
